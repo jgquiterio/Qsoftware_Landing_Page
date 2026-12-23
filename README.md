@@ -1,8 +1,8 @@
 # Qsoftware Landing Page
 
-**Live Demo:** https://jgquiterio.github.io/qsoftware_landing_page/
+**Live Demo:** https://jgquiterio.github.io/Qsoftware_Landing_Page/
 
-**Repository:** https://github.com/jgquiterio/qsoftware_landing_page
+**Repository:** https://github.com/jgquiterio/Qsoftware_Landing_Page
 
 ## Overview
 
